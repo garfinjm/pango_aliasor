@@ -1,4 +1,4 @@
-const CACHE_NAME = "pango-aliasor-v20261219";
+const CACHE_NAME = "pango-aliasor-v20261222";
 const ASSETS = [
   "./",
   "index.html",
